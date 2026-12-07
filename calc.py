@@ -5,6 +5,6 @@ def srednia(liczby):
     return sum(liczby) / len(liczby)
 
 def dziel(a, b):
-    return a / c
+    return a / b
 
 print(srednia([10, 20, 30]))
