@@ -5,6 +5,8 @@ def srednia(liczby):
     return sum(liczby) / len(liczby)
 
 def dziel(a, b):
+    if b == 0:
+        raise ValueError("Nie można dzielić przez zero")
     return a / b
 
 print(srednia([10, 20, 30]))
